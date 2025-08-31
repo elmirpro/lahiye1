@@ -6,7 +6,7 @@ public class Main {
         int a = 5;
         int b = 8;
         while(a != 0){
-            System.out.print("meblegi daxil edin:     ");
+            System.out.print("Meblegi daxil edin:     ");
             a = screen.nextInt();
             if (a < 0){
                 System.out.println("mebleg menfi(-) ola bilmez: ");
